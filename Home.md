@@ -20,7 +20,7 @@
 | [[技术架构与渲染管线]] | 单文件结构、场景分层、水面与天空着色器、后期链、降级与回退方式 |
 | [[本地运行与部署]] | 本地启动、GitHub Pages 工作流、Netlify、缓存与更新生效方式 |
 
-英文版：[[Home English|English pages]]
+英文版：[[English|Home English]]
 
 ## 三步上手
 
