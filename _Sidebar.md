@@ -1,6 +1,6 @@
 ## 水面时光
 
-- [[Home|首页]]
+- [[首页|Home]]
 - [[玩法与鱼种]]
 - [[操作与界面]]
 - [[技术架构与渲染管线]]
@@ -8,7 +8,7 @@
 
 ## Time on the Water
 
-- [[Home English|Home]]
+- [[Home (English)|Home English]]
 - [[Gameplay and Fish]]
 - [[Controls and UI]]
 - [[Architecture and Rendering]]
